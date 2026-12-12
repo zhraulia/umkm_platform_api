@@ -62,6 +62,8 @@ Map<String, dynamic> umkmUpdateRowToJson(ResultSetRow row) {
     'title': row.colByName('title') ?? '',
     'body': row.colByName('body') ?? '',
     'discountPercent': _parseInt(row.colByName('discount_percent')),
+    'menuId': row.colByName('menu_id'),
+    'categoryId': row.colByName('category_id'),
     'createdAt': formatIso8601WithOffset(row.colByName('created_at')),
   };
 }

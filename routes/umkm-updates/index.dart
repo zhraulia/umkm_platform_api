@@ -11,8 +11,8 @@ Future<Response> onRequest(RequestContext context) async {
 
   try {
     final db = context.read<Database>();
-    final rawUmkmId =
-        (context.request.uri.queryParameters['umkmId'] ?? '').trim();
+    final rawUmkmId = (context.request.uri.queryParameters['umkmId'] ?? '')
+        .trim();
 
     final params = <String, dynamic>{};
     var whereClause = '';
@@ -26,7 +26,8 @@ Future<Response> onRequest(RequestContext context) async {
       params['umkmId'] = parsedUmkmId;
     }
 
-    final sql = '''
+    final sql =
+        '''
 SELECT
   id,
   umkm_id,
@@ -34,6 +35,8 @@ SELECT
   discount_percent,
   title,
   body,
+  menu_id,
+  category_id,
   created_at
 FROM umkm_updates
 $whereClause
