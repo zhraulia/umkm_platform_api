@@ -46,6 +46,7 @@ Map<String, dynamic> menuRowToJson(
     'category': row.colByName('category') ?? '',
     'imageUrl': row.colByName('image_url'),
     'price': _parseInt(row.colByName('price')),
+    'stock': _parseInt(row.colByName('stock')) ?? 0,
     'rating': _parseDouble(row.colByName('rating')) ?? 0.0,
     'cookingDuration': row.colByName('cooking_duration'),
     'ingredients': ingredients,

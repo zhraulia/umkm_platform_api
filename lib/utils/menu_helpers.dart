@@ -11,6 +11,7 @@ SELECT
   m.subtitle,
   m.description,
   m.price,
+  m.stock,
   m.rating,
   m.image_url,
   m.cooking_duration,
