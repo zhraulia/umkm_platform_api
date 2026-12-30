@@ -1,0 +1,17 @@
+# File lingkungan lokal (jangan pernah sertakan ke dalam image Docker)
+.env
+.env.*
+
+# Metadata Git dan konfigurasi editor
+.git
+.vscode
+
+# Direktori pengujian, dokumentasi, dan hasil build lokal
+test
+docs
+build
+
+# Artefak sementara Dart dan Dart Frog
+.dart_tool
+.dart_frog
+coverage
